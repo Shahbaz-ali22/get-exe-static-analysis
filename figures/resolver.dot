@@ -1,0 +1,22 @@
+digraph flow {
+graph [bgcolor="#F6F8FA",pad=.26,ranksep=.34,nodesep=.35,dpi=145]
+node [shape=box,style="rounded,filled",fillcolor="#DFEAF7",color="#A9C5E1",fontname="DejaVu Sans",fontsize=11,margin=".16,.11",fontcolor="#142F4B"]
+edge [color="#57718C",fontname="DejaVu Sans",fontsize=10,arrowsize=.7]
+entry [label="tN.cK.rq  •  Entry point"]
+init [label="First initialization\nConstruct iy"]
+reg [label="Register iy.xuo for ResourceResolve"]
+ui [label="Windows Forms path\nApplication.Run(new dk())"]
+x [label="iy.xuo  •  Check auL",fillcolor="#CBEDE6"]
+q [label="iy.QuG()"]
+m [label="Requested name in iy.Yui?",fillcolor="#CBEDE6"]
+a [label="Return iy.HuC as Assembly"]
+b [label="Return null"]
+entry -> init -> reg
+entry -> ui [label="  startup path"]
+reg -> x [style=dashed,label="  only if resolution is requested"]
+x -> q [label="  false"]
+x -> m [label="  true"]
+q -> m
+m -> a [label="  yes"]
+m -> b [label="  no"]
+}
